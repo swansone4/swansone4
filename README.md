@@ -20,7 +20,7 @@ monitored like a production model.
 
 - [reactorphysicsproject-](https://github.com/swansone4/reactorphysicsproject-): neutron transport solver (Monte Carlo and diffusion) in Fortran
 
-##Planned/In-progress projects 
+## Planned/In-progress projects 
 - Physics-surrogate MLOps platform: end-to-end production ML system built on reactor physics solver
 - Containerized solver and cloud sweep engine: Turning Fortran/Python solver into production grade software with multi-stage docker image, regression tests against benchmark cases, and Github Actions CI
 - LLM evaluation harness for physics reasoning: a system that tests how well language models answer graduate level questions
